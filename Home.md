@@ -1,4 +1,4 @@
 Welcome to the avalonia-template wiki!
 
 Table of Contents:
-- [Resources Folder](/Resources-Folder)
+- [Resources Folder](/maniebra/avalonia-template/wiki/Resources-Folder)
